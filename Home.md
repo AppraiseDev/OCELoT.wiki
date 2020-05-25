@@ -13,4 +13,5 @@ Work on OCELoT started in 2019, as part of the Machine Translation Marathon in t
 - 5/25: code ownership transferred to AppraiseDev organisation;
 - 5/29: [OCELoT.MTEval.org](http://OCELoT.MTEval.org) upgraded for WMT20;
 - 6/01: start bug bash for WMT20 instance;
-- 6/15: WMT20 test week.
+- 6/08: WMT20 test set available from OCELoT;
+- 6/15: WMT20 test week ends.
