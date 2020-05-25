@@ -6,4 +6,4 @@ Project OCELoT aims at implementing an *O*pen, *C*ollaborative *E*valuation *L*e
 
 ## Current Focus
 
-Work on OCELoT started in 2019, as part of the Machine Translation Marathon in the Americas, hosted at University of Maryland. The one-week hackathon resulted in a simple, proof-of-concept version of the OCELoT vision. In 2020, we are extending the project by implementing support for both 1) the Workshop on Machine Translation (WMT20), and 2) the International Workshop on Spoken Language Translation (IWSLT20).
+Work on OCELoT started in 2019, as part of the Machine Translation Marathon in the Americas, hosted at University of Maryland. The one-week hackathon resulted in a simple, proof-of-concept version of the OCELoT vision. In 2020, we are extending the project by implementing support for both 1) the [Fifth Workshop on Machine Translation (WMT20)](http://statmt.org/wmt20/), and 2) the [International Workshop on Spoken Language Translation (IWSLT20)](http://www.iwslt.org/doku.php).
