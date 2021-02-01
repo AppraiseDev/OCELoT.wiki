@@ -12,6 +12,21 @@ Then, create first test sets and submissions:
 5. Logged in as a team "Create submission". If none test set is available, check the campaign deadline currenlty hardcoded in `leaderboard/views.py`.
 6. Submissions should be visible on the home page.
 
+## Database
+
+Generating the database diagram. On Ubuntu 20.04, install packages:
+
+    sudo apt-get install graphviz-dev graphviz pkg-config python3-pygraphviz
+    pip install django-extensions pygraphviz graphviz
+
+Add `django_extensions` to `INSTALLED_APPS` in `ocelot/settings.py`, then run:
+
+    python manage.py graph_models -a -g -o db.png
+
+The diagram generated for v0.0.1: [[images/db.png]]
+
+    
+
 ## Testing
 
 Unit tests:
