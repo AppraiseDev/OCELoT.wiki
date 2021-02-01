@@ -1,0 +1,19 @@
+# Development
+
+## Getting Started
+
+First, install requirements and initialize the database following [INSTALL.md](https://github.com/AppraiseDev/OCELoT/blob/master/INSTALL.md), and start the server.
+
+Then, create first test sets and submissions:
+1. Login to the admin panel (http://127.0.0.1:8000/admin) with your superuser account.
+2. Add two new languages.
+3. Add a new test set. For example, WMT test sets in SGML and TXT format can be used.
+4. Logout and "Register your team". Save the token number.
+5. Logged in as a team "Create submission". If none test set is available, check the campaign deadline currenlty hardcoded in `leaderboard/views.py`.
+6. Submissions should be visible on the home page.
+
+## Testing
+
+Unit tests:
+
+    python manage.py test
