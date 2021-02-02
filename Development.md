@@ -25,7 +25,14 @@ Add `django_extensions` to `INSTALLED_APPS` in `ocelot/settings.py`, then run:
 
 The diagram generated for v0.0.1: [[images/db.png]]
 
-    
+## Python Code Validation
+
+Code format/type checks are run automatically for new code. Test them locally before pushing your changes to the remote repo:
+
+    black -S -l 75 --check .
+    find . -name "*.py" | xargs mypy
+    find . -name "*.py" | xargs pylint-fail-under --fail_under 9
+    find . -name "*.py" | xargs reorder-python-imports --diff-only
 
 ## Testing
 
