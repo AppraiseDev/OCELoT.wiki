@@ -12,6 +12,14 @@ Then, create first test sets and submissions:
 5. Logged in as a team "Create submission". If none test set is available, check the campaign deadline currenlty hardcoded in `leaderboard/views.py`.
 6. Submissions should be visible on the home page.
 
+## Directory Structure
+
+    .
+    ├── leaderboard  # Implements competitions, test sets, submissions, etc.
+    ├── ocelot       # Main Django App files
+    ├── submissions  # Storage for submitted files, automatically created
+    └── testsets     # Storage for test sets, automatically created
+
 ## Database
 
 Generating the database diagram. On Ubuntu 20.04, install packages:
