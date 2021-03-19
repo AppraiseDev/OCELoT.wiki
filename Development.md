@@ -2,20 +2,23 @@
 
 ## Getting Started
 
-First, install requirements and initialize the database following [INSTALL.md](https://github.com/AppraiseDev/OCELoT/blob/master/INSTALL.md), and start the server.
+First, install requirements and initialize the database following [INSTALL.md](https://github.com/AppraiseDev/OCELoT/blob/master/INSTALL.md).
+For development install also development requirements from `requirements-dev.txt`.
 
-Then, create first test sets and submissions:
+Then, start the server and create your first competition, test set and submission:
 1. Login to the admin panel (http://127.0.0.1:8000/admin) with your superuser account.
 2. Add two new languages.
-3. Add a new test set. For example, WMT test sets in SGML and TXT format can be used.
-4. Logout and "Register your team". Save the token number.
-5. Logged in as a team "Create submission". If none test set is available, check the campaign deadline currenlty hardcoded in `leaderboard/views.py`.
-6. Submissions should be visible on the home page.
+3. Add a new competition.
+4. Add a new test set. For example, WMT test sets in SGML and TXT format can be used. For testing you may use [sample data from unit tests](https://github.com/AppraiseDev/OCELoT/tree/master/leaderboard/testdata).
+5. Logout and "Register your team". Save the token number.
+6. Logged in as a team "Create submission". If none test set is available, check the campaign deadline and start time.
+7. Submissions should be visible on the competition leaderboard.
 
 ## Directory Structure
 
     .
-    ├── leaderboard  # Implements competitions, test sets, submissions, etc.
+    ├── evaluation   # App implementing comparison of two systems/submissions.
+    ├── leaderboard  # App implementing competitions, test sets, submissions, etc.
     ├── ocelot       # Main Django App files
     ├── submissions  # Storage for submitted files, automatically created
     └── testsets     # Storage for test sets, automatically created
@@ -37,11 +40,11 @@ The diagram generated for v0.0.1: [[images/db.png]]
 
 Code format/type checks are run automatically for new code. You may test them locally via:
 
-    pip install black mypy pylint-fail-under reorder-python-imports safety  # Install requirements
+    pip install -r requirements-dev.txt  # Install development requirements if needed
     black -S -l 75 --check .
-    find . -name "*.py" | xargs mypy
-    find . -name "*.py" | xargs pylint-fail-under --fail_under 9
-    find . -name "*.py" | xargs reorder-python-imports --diff-only
+    find . -name "*.py" -not -path "./venv*" | xargs mypy
+    find . -name "*.py" -not -path "./venv*" | xargs pylint --fail-under 9 --rcfile setup.cfg
+    find . -name "*.py" -not -path "./venv*" | xargs reorder-python-imports --diff-only
 
 Notes:
 - All migration files will start with `# pylint: disable=invalid-name,missing-docstring`
