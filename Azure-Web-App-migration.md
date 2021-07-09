@@ -12,3 +12,5 @@ Random notes from working through the web app migration process:
 - Currently (7/09/2021) there is no support for running cron-like web jobs for Linux-powered app service plans :(
 
 - Need to define set of `OCELOT_...` environment variables honoured by code base.
+
+- Setting up vNet and private link connection to PostgreSQL database server was quite a pain. One open issue is how to connect to the database without having to use a browser-based web SSH shell...
