@@ -10,3 +10,5 @@ Random notes from working through the web app migration process:
 - Backup of all non-database data should happen via copying data from the web app's `/home/site/wwwroot/` folder.
 
 - Currently (7/09/2021) there is no support for running cron-like web jobs for Linux-powered app service plans :(
+
+- Need to define set of `OCELOT_...` environment variables honoured by code base.
