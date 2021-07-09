@@ -8,3 +8,5 @@ Random notes from working through the web app migration process:
 - We have to think about static vs user-uploaded files: this brings up `STATIC_ROOT` vs `MEDIA_ROOT` questions for `ocelot/settings.py`. We also need to decide if we want to use/set `MEDIA_URL` to serve media files?
 
 - Backup of all non-database data should happen via copying data from the web app's `/home/site/wwwroot/` folder.
+
+- Currently (7/09/2021) there is no support for running cron-like web jobs for Linux-powered app service plans :(
